@@ -6,4 +6,16 @@ This microservice is used to provide a very important feature to the application
 
 Here we are going to present in more detail all of the use cases that this microservice offers:
 
-#### Create a Team
+#### Create a Team - this is the use case where the user creates a team 
+
+#### Delete a Team - this is the use case where the user deletes an existing team.
+
+#### Update Team name - this is the use case where the user changes the name of the team.
+
+#### Update Team formation- this is the use case where the user changes the formation of the team.
+
+#### Update Player position - this is the use case where the user changes the position of the player in the team.
+
+#### Select a Team - this is the use case where the user selects a team which is already created.
+
+
