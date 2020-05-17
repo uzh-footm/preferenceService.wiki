@@ -25,4 +25,5 @@ Here we are going to present in more detail all of the use cases that this micro
 
 #### Select a Team - this is the use case where the user selects a team which is already created.
 
-
+### Testing of the microservice
+In order to ensure that we have a fully working web application we have tested each part of the application using dropwizard-testing module to test resource classes, representation classes, serialization, deserialization, client implementation.
