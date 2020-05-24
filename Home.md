@@ -5,7 +5,7 @@ This microservice is used to provide a very important feature to the application
 ### Swagger API documentation
 In the picture below can be found all of the REST endpoint of the application. For further information about the response and requests please look at the swagger API documentation on this link: 
 
-https://app.swaggerhub.com/apis/lazemi9/preferenceService/1.0.0#/default/put_teams__teamId__name
+https://app.swaggerhub.com/apis/lazemi9/preferenceService/1.0.0
 
 ![ Swagger api ](https://i.imgur.com/fOXmQMH.png)
 
