@@ -27,3 +27,13 @@ Here we are going to present in more detail all of the use cases that this micro
 
 ### Testing of the microservice
 In order to ensure that we have a fully working web application we have tested each part of the application using dropwizard-testing module to test resource classes, representation classes, serialization, deserialization, client implementation.
+
+### CI 
+
+Travis CI is used for continuous integration, it does the following jobs. 
+- Building 
+- Testing 
+- Pushing the docker image to docker registry (docker image is built using the maven-Spotify plugin)
+- Pushing the Javadoc to Github pages ( https://uzh-footm.github.io/preferenceService/ )
+- Pushing the code or analysis to sonarCloud 
+- Integrated with coveralls 
